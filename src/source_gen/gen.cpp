@@ -24,7 +24,7 @@ string KernelBuilder::emitKernelCode(string kernelName) {
 // }
 
 void KernelBuilder::writeMTLFile() {
-    FILE* cgenKernelFile = fopen("tmp/source.metal", "w");
+    FILE* cgenKernelFile = fopen("/tmp/source.metal", "w");
     if (!cgenKernelFile) cerr << "File not found: tmp/source.metal" << endl;
 
     const string codeString = emitKernelCode("add_");
